@@ -1,0 +1,349 @@
+*{
+    font-family: "Isometra", serif;
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+
+}
+.header {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 500px;
+    border-bottom: 2px solid rgb(199, 199, 199);
+}
+
+.logo {
+    /* //border: 2px solid red; */
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    font-size:30px;
+    font-weight: bold;
+    
+}
+
+.Home {
+    height: 400px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+}
+
+.container {
+    width: 75%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    ;
+
+}
+
+.homeleft {
+    width: 55%;
+}
+
+.title {
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 13px;
+    color: #202938;
+}
+
+.desc {
+    width: 90%;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #4b5563;
+    font-size: 25px;
+}
+
+.button{
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 15px;
+    background-color: blue;
+    border: 2px solid darkblue;
+    border-radius: 20px;
+    width: 290px;
+    height: 70px;
+    color: white;
+}
+
+.portfolio-button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 3px;
+
+}
+ .procard {
+    width: 32%;
+    height: 200px;
+
+    background-color: #f5f6f8;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+ .protit {
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.prodesc {
+    font-size: 4px;
+    line-height: 1.7;
+    color: #6b7280;
+}
+
+
+
+/* .......................................................................................................................................................................................... */
+
+#bio{
+    background-color: whitesmoke;
+    height :650px;
+}
+.center{
+display:flex;
+justify-content: center;
+font-size: 40px;
+/* border: 2px solid ; */
+}
+#sim{
+    display:flex;
+justify-content: center;
+font-size: 30px;
+/* border: 2px solid ; */
+}
+#come{
+    display:flex;
+justify-content: center;
+font-size: 30px;
+/* border: 2px solid ; */
+}
+#time{
+    display:flex;
+justify-content: center;
+font-size: 30px;
+/* border: 2px solid ; */
+}
+#in{
+    display:flex;
+justify-content: center;
+font-size: 30px;
+/* border: 2px solid ; */
+}
+
+
+
+/* ............................................................................................................................................................................... */
+
+
+#port{
+    background-color: white;
+    height :550px;
+}
+#folio{
+    /* border: 2px solid black; */
+    display:flex;
+justify-content: center;
+font-size: 40px;
+}
+#fea{
+    display:flex;
+justify-content: center;
+font-size: 30px;
+    /* border: 2px solid black; */
+
+}
+.box{
+    
+font-size: 25px;
+    /* border: 2px solid black; */
+    border-radius: 50px;
+    background-color:rgb(240, 243, 243);
+    height: 250px;
+    width: 800px;
+    margin-top: 30px;
+}
+#box1{
+    display: flex;
+    justify-content: space-around;
+}
+
+p{
+    margin-left: 30px;;
+}
+h2{
+    margin-left:20px;
+}
+
+
+
+/* ..................................................................................................................................................................................... */
+#skil{
+    background-color:whitesmoke;
+    height :900px;
+}
+#skill{
+    /* border: 2px solid black; */
+    display:flex;
+justify-content: center;
+font-size: 80px;
+}
+#comm{
+    /* border: 2px solid black; */
+    display:flex;
+justify-content: center;
+font-size: 40px;
+font-weight: 400;
+}
+.full{
+    font-size: 15px;
+    /* border: 2px solid black; */
+    border-radius: 10px;
+    background-color:antiquewhite;
+    height: 10px;
+}
+#sen{
+    display: flex;
+    /* border: 2px solid red; */
+    width: 3500px;
+    height:600px;
+    justify-content: space-evenly;
+}
+#lang{
+    margin-top: 50px;
+    height: 500px;
+    width: 900px;
+    background-color: rgb(255, 253, 253);
+   border-radius: 40px;
+    border: 2px solid  black;
+flex-direction: column;
+justify-content: center;
+align-items: center;}
+.tech{
+    margin-top: 50px;
+    height: 500px;
+    width: 1500px;
+    background-color: rgb(255, 253, 253);
+    border-radius: 40px;
+    border: 2px solid  black;
+}
+.bold{
+    padding-left: 20px;
+    font-size: 25px;
+    font-weight: 10;
+}
+.col{
+    color: darkblue;
+    font-size: 35px;
+    font-weight: soild;
+
+}
+.full{
+    
+     background-color:rgb(204, 197, 197);
+    border:2px solid  rgb(45, 45, 45);
+    border-radius: 90px;
+    width: 200px;
+    height:90px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    font-size: 20px;
+    font-size: 35px;
+    font-weight: solid;
+    padding-left: 20px;
+    
+}
+.prog{
+     display: flex;
+     justify-content: space-evenly;
+    
+}
+#set{
+    padding-left: 30px;
+    font-size: 30px;
+    font-weight:soild;
+    color:black;
+}
+
+.langu{
+   
+    background-color: rgb(204, 197, 197);
+    border:2px solid  rgb(229, 218, 218);
+    border-radius: 90px;
+    width: 200px;
+    height:90px;
+    margin: 50px;
+    font-size: 20px;
+    
+}
+/* ............................................................................................................................................................ */
+
+#conc{
+    background-color: rgb(34, 34, 34);
+    border-radius: 10px;
+    height:1000px;
+    width: 100%;
+    color: white;
+}
+#tac{
+    display:flex;
+justify-content: center;
+font-size: 40px;
+    
+}
+#get{
+    display:flex;
+justify-content: center;
+font-size: 40px;
+}
+#value{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid wheat;
+    background-color: rgb(192, 188, 188);
+    width:1600px;
+    height:550px;
+margin-left: 1000px;
+margin-top: 60px;
+margin-bottom: 20px;
+border-radius: 20px;
+}
+.class{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* border: 2px solid darkcyan; */
+    margin-top: 80px;
+    width:800px;
+    height: 200px;
+    font-size: 40px;
+    font-weight: solid;
+    background-color: black;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
